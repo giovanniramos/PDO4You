@@ -12,7 +12,7 @@ jobs:
       contents: write # Permissão para o robô commitar no repositório
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Update Year in LICENSE File
         run: |
